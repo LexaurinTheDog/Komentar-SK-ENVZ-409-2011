@@ -388,7 +388,7 @@ Ustanovenie § 18 zakladá **oprávnenie orgánov štátnej správy vstupovať n
 
 **Náhrada za obmedzenie (ods. 3).** Vlastník alebo užívateľ obmedzený v obvyklom užívaní nehnuteľnosti má právo na jednorazovú primeranú náhradu. Právo sa uplatňuje u orgánu, ktorý činnosti zabezpečoval, a zaniká, ak sa neuplatní do jedného roka od výkonu činností; ide o prekluzívnu lehotu. Primeranosť sa posudzuje podľa rozsahu a trvania obmedzenia, nie podľa hodnoty nehnuteľnosti.
 
-**Osobitné územia (ods. 4).** Vstup do objektov slúžiacich obrane a bezpečnosti štátu a na územia, kde možno povoľovať stavby len so súhlasom príslušných orgánov (poznámka [30]), upravujú osobitné predpisy uvedené v poznámke [31], napríklad zákon o vojenských obvodoch a zákon o ochrane utajovaných skutočností.
+**Osobitné územia (ods. 4).** Vstup do objektov slúžiacich obrane a bezpečnosti štátu a na územia, kde možno povoľovať stavby len so súhlasom príslušných orgánov (poznámka [30]), upravujú osobitné predpisy uvedené v poznámke [31], napríklad zákon o obrane Slovenskej republiky a zákon o ochrane utajovaných skutočností.
 
 Treba rozlišovať vstup podľa § 18 od oprávnenia osoby vykonávajúcej štátny dozor vstupovať na nehnuteľnosti so záťažou podľa § 15 ods. 3 písm. a), ktoré sa týka kontrolovaných subjektov a nie je viazané na desaťdňové oznámenie.
 
